@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+C:\Users\Edilan Gomes\eclipse-Estudo-projetos\.metadata\.plugins\org.eclipse.jdt.core
+1040882562.index
+2627657950.index
+572734640.index
+2406048031.index
+1865797976.index

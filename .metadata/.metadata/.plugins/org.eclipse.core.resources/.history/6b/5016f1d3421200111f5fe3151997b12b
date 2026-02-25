@@ -1,0 +1,69 @@
+import java.util.Locale;
+import java.util.Scanner;
+
+public class funcoesMatematicas {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		/*double A = Math.sqrt(81);
+		double B = Math.pow(3.0, 4.0);
+		double C = Math.abs(-5.0);
+		
+		System.out.println(" raiz quadrada de 81 é : " + A);
+		System.out.println("3.0 elevado a 4.0 é : "+ B);
+		System.out.println("O valor absoluto de -5.0 é : "+ C);*/
+		
+		/*//Faça um programa para ler dois valores inteiros, e depois mostrar na tela a soma desses números com uma
+		//mensagem explicativa, conforme exemplos.*/
+		/*Scanner entrada = new Scanner(System.in);
+		System.out.println("Digite 1 numero inteiro: ");
+		int num1 = entrada.nextInt();
+		System.out.println("Digite outro numero inteiro : ");
+		int num2 = entrada.nextInt();
+		
+		int soma = num1 + num2;
+		
+		System.out.println(" A Soma entre "+ num1 + " + " + num2 + " é "+ soma);
+		System.out.println("----------------------------");
+		
+		/**Faça um programa para ler o valor do raio de um círculo, e depois mostrar o valor da área deste círculo com quatro
+		//	casas decimais conforme exemplos.
+		//	Fórmula da área: area = π . raio2
+		//	Considere o valor de π = 3.14159**/
+		/*entrada.useLocale(Locale.US);
+		double pi = 3.14159;
+		System.out.println("Digite área do circulo : ");
+		double raio = entrada.nextDouble();
+		double area = Math.pow(raio, 2) * pi;
+		System.out.printf("A area deste circulo é %.4f%n",area);*/
+		
+		
+		Scanner entrada = new Scanner(System.in);
+		/*System.out.println("Valor de A :");
+		int A = entrada.nextInt();
+		System.out.println("Valor de B :");
+		int B = entrada.nextInt();
+		System.out.println("Valor de C :");
+		int C = entrada.nextInt();
+		System.out.println("Valor de D :");
+		int D = entrada.nextInt();
+		
+		
+		int diferenca = (A * B - C * D);
+		System.out.println("Diferença = "+diferenca);*/
+		entrada.useLocale(Locale.US);
+		System.out.println("Numero do Funcionario : ");
+		int numeroFuncionario = entrada.nextInt();
+		System.out.println("Horas Trabalhadas : ");
+		double horasTrabalhadas = entrada.nextDouble();
+		System.out.println("Salario por Hora trabalhada : ");
+		double valorPorHora = entrada.nextDouble();
+		double salario;
+		
+		salario = valorPorHora * horasTrabalhadas;
+		
+		System.out.println("Salario : "+ salario );
+	}
+
+}

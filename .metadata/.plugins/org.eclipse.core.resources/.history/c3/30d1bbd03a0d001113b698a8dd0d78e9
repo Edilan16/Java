@@ -1,0 +1,15 @@
+
+public class main {
+	public static void main(String[]args) {
+		double valor = 20.00;
+		
+		System.out.println("CONVERSÃO EM DOLAR ");
+		double conversao_Dolar = valor * 5.24 %.2F;
+		
+		
+		
+		System.out.println(valor + " em Dolar é " + conversao_Dolar );
+		
+				
+	}
+}

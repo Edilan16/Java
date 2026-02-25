@@ -1,0 +1,3 @@
+Void main() {
+	IO.println("Olá Mundo !");
+}

@@ -1,0 +1,64 @@
+import java.util.Scanner;
+public class main {
+	public static void main(String[] args) {
+		
+		double Dolar = 5.24;
+		double Euro = 6.17;
+		double Libra = 7.06;
+		Scanner entrada = new Scanner(System.in);
+		
+		System.out.println("Escolha uma conversão: ");
+		System.out.println("Digite [1] para DOLAR ");
+		System.out.println("Digite [2] para EURO ");
+		System.out.println("Digite [3] para LIBRA ");
+		
+		
+		int moeda = entrada.nextInt();
+		
+		if(moeda == 1) {
+		
+			System.out.println("Qual valor você deseja converter de Dolar para Real : ");
+			
+			
+			double valor = entrada.nextDouble();
+			
+			System.out.println("CONVERSÃO DO DOLAR PRA REAL ");
+			double conversao = valor * Dolar;
+			
+			String valorformatado = String.format("%.2f", conversao);
+			
+			System.out.println( valorformatado );
+			
+		}
+		
+		else if(moeda == 2) {
+			System.out.println("Qual valor você deseja converter de EURO para Real : ");
+			
+			
+			double valor = entrada.nextDouble();
+			
+			System.out.println("CONVERSÃO DO EURO PRA REAL ");
+			double conversao = valor * Euro ;
+			
+			String valorformatado = String.format("%.2f", conversao);
+			
+			System.out.println( valorformatado );
+		
+		}
+		
+		else if (moeda == 3) {
+			System.out.println("Qual valor você deseja converter de LIBRA para Real : ");
+			
+			
+			double valor = entrada.nextDouble();
+			
+			System.out.println("CONVERSÃO DE LIBRA PRA REAL ");
+			double conversao = valor * Libra ;
+			
+			String valorformatado = String.format("%.2f", conversao);
+			
+			System.out.println( valorformatado );
+			
+		}
+	}
+}

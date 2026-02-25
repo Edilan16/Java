@@ -1,0 +1,30 @@
+import java.util.Scanner;
+
+public class funcoesMatematicas {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		double A = Math.sqrt(81);
+		double B = Math.pow(3.0, 4.0);
+		double C = Math.abs(-5.0);
+		
+		System.out.println(" raiz quadrada de 81 é : " + A);
+		System.out.println("3.0 elevado a 4.0 é : "+ B);
+		System.out.println("O valor absoluto de -5.0 é : "+ C);
+		
+		/*//Faça um programa para ler dois valores inteiros, e depois mostrar na tela a soma desses números com uma
+		//mensagem explicativa, conforme exemplos.*/
+		Scanner entrada = new Scanner(System.in);
+		System.out.println("Digite 1 numero inteiro: ");
+		int num1 = entrada.nextInt();
+		System.out.println("Digite outro numero inteiro : ");
+		int num2 = entrada.nextInt();
+		
+		int soma = num1 + num2;
+		
+		System.out.println(" A Soma entre "+ num1 + " + " + num2 + " é "+ soma);
+
+	}
+
+}
